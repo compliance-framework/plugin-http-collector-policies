@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/compliance-framework/plugin-http-collector-policies/compare/v0.2.2...v0.2.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#14](https://github.com/compliance-framework/plugin-http-collector-policies/issues/14)) ([c6cf709](https://github.com/compliance-framework/plugin-http-collector-policies/commit/c6cf70969dd825204462322009d138600260ee58))
+
 ## [0.2.2](https://github.com/compliance-framework/plugin-http-collector-policies/compare/v0.2.1...v0.2.2) (2026-12-02)
 
 
